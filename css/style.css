@@ -1,0 +1,316 @@
+* {
+    box-sizing: border-box;
+}
+
+:root {
+    --white: rgb(255, 249, 249);
+    --black: rgb(0, 0, 0);
+    --hover-color: #5c9d7d;
+    --main-color-green: #a2cf8d;
+    --background-color-grey: #3f3f3f;
+    --form-color-grey: #adadad;
+    --background-color-lightgrey: #f2f2f2;
+    font-family: "Open Sans", sans-serif;
+}
+
+/* HEADER -----------------------------------------*/
+
+header {
+    max-width: 80rem;
+    height: 35rem;
+    margin: auto;
+    background-image: url(/img/header.jpg);
+    background-repeat: no-repeat;
+    background-size: 80rem auto;
+}
+
+.navbar {
+    display: flex;
+    flex-direction: row;
+}
+
+.navbar figure {
+    margin: 0;
+    width: 65%;
+}
+
+.navbar img {
+    padding: 5px 10px;
+    /* top/bottom = 10px, left/right = 20px */
+}
+
+.navbar ul {
+    display: flex;
+    flex-direction: row;
+    list-style: none;
+    gap: 10px;
+    white-space: nowrap;
+}
+
+.navbar ul li a {
+    text-decoration: none;
+    color: var(--white);
+    text-transform: uppercase;
+}
+
+.navbar ul li a:hover {
+    color: var(--hover-color);
+}
+
+.header-intro {
+    padding-top: 4rem;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+
+}
+
+.header-intro> :not(:nth-child(3)) {
+    text-transform: uppercase;
+}
+
+.header-intro p:first-child {
+    color: var(--hover-color);
+}
+
+main,
+footer {
+    max-width: 80rem;
+    margin: auto;
+}
+
+/* MAIN -----------------------------------------*/
+
+/* Section what-we-do -----------------------------------------*/
+.what-we-do {
+    background-color: var(--white);
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    justify-items: center;
+    align-items: center;
+}
+
+.intro-header {
+    text-transform: uppercase;
+    margin-top: 5rem;
+}
+
+.what-container {
+    display: flex;
+    flex-direction: row;
+    gap: 1.5rem;
+}
+
+.what-container-card {
+    height: 15rem;
+    text-align: center;
+    box-shadow: 0px 0px 15px #cdcdcd;
+    padding: 10px 10px;
+
+}
+
+
+
+/* Section offer -----------------------------------------*/
+.offer {
+    width: 100%;
+    display: flex;
+    flex-direction: row;
+    background-color: var(--background-color-grey);
+    height: 25rem;
+    margin-top: 3rem;
+}
+
+.offer-text {
+    flex-basis: 40%;
+    padding: 40px 20px;
+}
+
+.offer-img img {
+    width: 15rem;
+    height: auto;
+}
+
+.offer-img {
+    position: relative;
+    margin-left: 5rem;
+    margin-top: 2rem;
+}
+
+.offer-img-pancakes {
+    position: absolute;
+    top: 100px;
+    z-index: 3;
+}
+
+.offer-img-cups {
+    position: absolute;
+    left: 100px;
+}
+
+.offer-img-nachos {
+    position: absolute;
+    top: 150px;
+    left: 150px;
+}
+
+/* Section our-portfolio  -----------------------------------------*/
+
+.our-portfolio {
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.our-portfolio-navbar {
+    justify-items: center;
+}
+
+
+.our-portfolio-navbar ul {
+    display: flex;
+    flex-direction: row;
+    gap: 10px;
+}
+
+.our-portfolio-navbar ul li {
+    list-style: none;
+}
+
+.our-portfolio-navbar ul li a {
+    text-decoration: none;
+    color: var(--black);
+}
+
+.our-portfolio-navbar ul li a:hover {
+    color: var(--hover-color);
+}
+
+.our-portfolio-gallery {
+    display: flex;
+    flex-direction: row;
+    gap: 20px;
+}
+
+.our-portfolio-gallery img {
+    width: 18rem;
+    height: auto;
+}
+
+
+/* Section contact-us  -----------------------------------------*/
+
+.contact-us {
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    background-color: var(--background-color-grey);
+}
+
+.contact-us-container {
+    display: flex;
+    flex-direction: row;
+    padding-bottom: 3rem;
+}
+
+.contact-us-map {
+    margin: 0;
+}
+
+.contact-us-form {
+    display: flex;
+    flex-direction: column;
+}
+
+.contact-us-form-first-row {
+    display: flex;
+    flex-direction: row;
+    gap: 10px;
+    margin: 10px;
+}
+
+.contact-us-form input:not([type="submit"]) {
+    background-color: var(--form-color-grey);
+}
+
+.contact-us-form-message {
+    margin: 20px;
+    height: 40%;
+}
+
+
+.contact-us-form input[type=submit] {
+    width: 30%;
+    margin: 0.5rem;
+}
+
+.btn {
+    border: none;
+    padding: 10px 20px;
+    text-align: center;
+    text-transform: uppercase;
+    border-radius: 15px;
+    font-size: 16px;
+    margin: 4px 2px;
+    cursor: pointer;
+}
+
+.btn:hover {
+    color: var(--hover-color);
+}
+
+.bg-white {
+    background-color: white;
+    color: var(--black);
+}
+
+.bg-green {
+    background-color: var(--main-color-green);
+    color: white;
+}
+
+.text-white {
+    color: var(--white);
+}
+
+.top-border {
+    border-top: 3px solid var(--black);
+    width: 3rem;
+    margin-bottom: 2rem;
+}
+
+.top-border-white {
+    border-top: 3px solid var(--white);
+}
+
+/* FOOTER -----------------------------------------*/
+
+footer {
+    background: #222;
+    color: white;
+    text-align: center;
+    padding: 15px;
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+}
+
+.footer-nav {
+    display: flex;
+    flex-direction: row;
+}
+
+.footer p {
+    flex-basis: 50%;
+    width: 40rem;
+}
+
+.footer-nav ul {
+    list-style: none;
+    display: flex;
+    flex-direction: row;
+    gap: 5px;
+}
